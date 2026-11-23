@@ -24,27 +24,27 @@ This repository makes the Hugging Face portfolio discoverable from GitHub while 
 
 ## Current snapshot
 
-Last synchronized: `2026-11-16T15:38:14+00:00`
+Last synchronized: `2026-11-23T17:59:18+00:00`
 
 | Publisher | Models | Datasets | Spaces | Downloads |
 |---|---:|---:|---:|---:|
-| [GoktugD](https://huggingface.co/GoktugD) | 30 | 20 | 9 | 2,617 |
-| [Werea-co](https://huggingface.co/Werea-co) | 19 | 5 | 6 | 1,447 |
+| [GoktugD](https://huggingface.co/GoktugD) | 30 | 20 | 9 | 2,054 |
+| [Werea-co](https://huggingface.co/Werea-co) | 19 | 5 | 6 | 1,881 |
 
 ## Most-used models
 
 | Model | Task | Downloads | Likes |
 |---|---|---:|---:|
-| [GoktugD/DUSUNEN-Rota-270M-v1](https://huggingface.co/GoktugD/DUSUNEN-Rota-270M-v1) | sentence-similarity | 69 | 1 |
-| [Werea-co/Werea-TR-TextRestore](https://huggingface.co/Werea-co/Werea-TR-TextRestore) | text-generation | 61 | 6 |
-| [Werea-co/Werea-TSS](https://huggingface.co/Werea-co/Werea-TSS) | text-to-speech | 48 | 2 |
-| [GoktugD/NanoSOC-Gemstone-2B-GGUF](https://huggingface.co/GoktugD/NanoSOC-Gemstone-2B-GGUF) | text-generation | 46 | 0 |
-| [Werea-co/Werea-DocOCR-1B](https://huggingface.co/Werea-co/Werea-DocOCR-1B) | image-to-text | 44 | 5 |
-| [GoktugD/NanoSOC-Gemstone-4B-GGUF](https://huggingface.co/GoktugD/NanoSOC-Gemstone-4B-GGUF) | text-generation | 43 | 0 |
-| [Werea-co/Werea-KVKK-PII-150M](https://huggingface.co/Werea-co/Werea-KVKK-PII-150M) | token-classification | 40 | 0 |
-| [GoktugD/DUSUNEN-Nokta-68M-v1](https://huggingface.co/GoktugD/DUSUNEN-Nokta-68M-v1) | token-classification | 31 | 1 |
-| [GoktugD/DUSUNEN-Oku-62M-v1](https://huggingface.co/GoktugD/DUSUNEN-Oku-62M-v1) | image-to-text | 25 | 1 |
-| [GoktugD/DUSUNEN-Atlas-278M-v1](https://huggingface.co/GoktugD/DUSUNEN-Atlas-278M-v1) | sentence-similarity | 19 | 3 |
+| [Werea-co/Werea-TSS](https://huggingface.co/Werea-co/Werea-TSS) | text-to-speech | 99 | 2 |
+| [Werea-co/Werea-TR-TextRestore](https://huggingface.co/Werea-co/Werea-TR-TextRestore) | text-generation | 56 | 6 |
+| [Werea-co/Werea-KVKK-PII-150M](https://huggingface.co/Werea-co/Werea-KVKK-PII-150M) | token-classification | 51 | 0 |
+| [GoktugD/DUSUNEN-Rota-270M-v1](https://huggingface.co/GoktugD/DUSUNEN-Rota-270M-v1) | sentence-similarity | 46 | 1 |
+| [Werea-co/Werea-DocOCR-1B](https://huggingface.co/Werea-co/Werea-DocOCR-1B) | image-to-text | 45 | 5 |
+| [GoktugD/NanoSOC-Gemstone-2B-GGUF](https://huggingface.co/GoktugD/NanoSOC-Gemstone-2B-GGUF) | text-generation | 45 | 0 |
+| [GoktugD/NanoSOC-Gemstone-4B-GGUF](https://huggingface.co/GoktugD/NanoSOC-Gemstone-4B-GGUF) | text-generation | 37 | 0 |
+| [Werea-co/Werea-TR-QA](https://huggingface.co/Werea-co/Werea-TR-QA) | question-answering | 35 | 0 |
+| [Werea-co/Werea-TR-NLI](https://huggingface.co/Werea-co/Werea-TR-NLI) | text-classification | 33 | 0 |
+| [Werea-co/Werea-TR-QuestionType](https://huggingface.co/Werea-co/Werea-TR-QuestionType) | text-classification | 28 | 0 |
 
 <!-- portfolio:end -->
 
