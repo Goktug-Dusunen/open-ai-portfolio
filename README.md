@@ -24,27 +24,27 @@ This repository makes the Hugging Face portfolio discoverable from GitHub while 
 
 ## Current snapshot
 
-Last synchronized: `2026-12-07T19:09:32+00:00`
+Last synchronized: `2026-12-15T01:29:52+00:00`
 
 | Publisher | Models | Datasets | Spaces | Downloads |
 |---|---:|---:|---:|---:|
-| [GoktugD](https://huggingface.co/GoktugD) | 30 | 20 | 9 | 2,851 |
-| [Werea-co](https://huggingface.co/Werea-co) | 19 | 5 | 6 | 3,187 |
+| [GoktugD](https://huggingface.co/GoktugD) | 31 | 20 | 9 | 2,925 |
+| [Werea-co](https://huggingface.co/Werea-co) | 20 | 5 | 6 | 3,689 |
 
 ## Most-used models
 
 | Model | Task | Downloads | Likes |
 |---|---|---:|---:|
-| [GoktugD/NanoSOC-Gemstone-4B-GGUF](https://huggingface.co/GoktugD/NanoSOC-Gemstone-4B-GGUF) | text-generation | 245 | 0 |
-| [GoktugD/NanoSOC-Gemstone-2B-GGUF](https://huggingface.co/GoktugD/NanoSOC-Gemstone-2B-GGUF) | text-generation | 199 | 0 |
-| [Werea-co/Werea-TSS](https://huggingface.co/Werea-co/Werea-TSS) | text-to-speech | 88 | 2 |
-| [Werea-co/Werea-KVKK-PII-150M](https://huggingface.co/Werea-co/Werea-KVKK-PII-150M) | token-classification | 74 | 0 |
-| [Werea-co/Werea-TR-TextRestore](https://huggingface.co/Werea-co/Werea-TR-TextRestore) | text-generation | 58 | 6 |
-| [Werea-co/Werea-TR-QA](https://huggingface.co/Werea-co/Werea-TR-QA) | question-answering | 44 | 0 |
-| [Werea-co/Werea-TR-Sentiment](https://huggingface.co/Werea-co/Werea-TR-Sentiment) | text-classification | 43 | 0 |
-| [Werea-co/Werea-DocOCR-1B](https://huggingface.co/Werea-co/Werea-DocOCR-1B) | image-to-text | 42 | 5 |
-| [Werea-co/Werea-TR-NLI](https://huggingface.co/Werea-co/Werea-TR-NLI) | text-classification | 39 | 0 |
-| [GoktugD/DUSUNEN-Oku-62M-v1](https://huggingface.co/GoktugD/DUSUNEN-Oku-62M-v1) | image-to-text | 38 | 1 |
+| [GoktugD/NanoSOC-Gemstone-4B-GGUF](https://huggingface.co/GoktugD/NanoSOC-Gemstone-4B-GGUF) | text-generation | 228 | 0 |
+| [GoktugD/NanoSOC-Gemstone-2B-GGUF](https://huggingface.co/GoktugD/NanoSOC-Gemstone-2B-GGUF) | text-generation | 191 | 0 |
+| [Werea-co/Werea-TSS](https://huggingface.co/Werea-co/Werea-TSS) | text-to-speech | 73 | 2 |
+| [Werea-co/Werea-KVKK-PII-150M](https://huggingface.co/Werea-co/Werea-KVKK-PII-150M) | token-classification | 71 | 0 |
+| [Werea-co/Werea-TR-TextRestore](https://huggingface.co/Werea-co/Werea-TR-TextRestore) | text-generation | 59 | 6 |
+| [Werea-co/Werea-TR-QA](https://huggingface.co/Werea-co/Werea-TR-QA) | question-answering | 49 | 0 |
+| [Werea-co/Werea-LLM-3B](https://huggingface.co/Werea-co/Werea-LLM-3B) | text-generation | 43 | 0 |
+| [Werea-co/Werea-TR-Sentiment](https://huggingface.co/Werea-co/Werea-TR-Sentiment) | text-classification | 42 | 0 |
+| [Werea-co/Werea-TR-QuestionType](https://huggingface.co/Werea-co/Werea-TR-QuestionType) | text-classification | 42 | 0 |
+| [Werea-co/Werea-TR-NLI](https://huggingface.co/Werea-co/Werea-TR-NLI) | text-classification | 41 | 0 |
 
 <!-- portfolio:end -->
 
